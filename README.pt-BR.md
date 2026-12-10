@@ -14,9 +14,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/stack.svg"/><img width="100%" alt="Stack. Backend: .NET, C#, VB.NET, Node.js, NestJS, Express, Fastify, Prisma; Frontend: React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind, Vite, HTML, CSS; Mobile: React Native, Expo, Swift, Rust, Android, iOS; Dados: SQL Server, PostgreSQL, SQLite; DevOps: Docker, Azure, Railway, GitHub Actions, Git, GitHub, Azure DevOps; IA: Claude Code, Spec-Driven Development, OpenRouter, Ollama, Automações, Bots; Design · Ferramentas: Figma, Visual Studio, VS Code" src="./cards/light/pt/stack.svg"/></picture>
 
-<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/heatmap.svg"/><img width="100%" alt="Contribuições no GitHub nos últimos 12 meses: 170" src="./cards/light/pt/heatmap.svg"/></picture></a>
+<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/heatmap.svg"/><img width="100%" alt="Contribuições no GitHub nos últimos 12 meses: 175" src="./cards/light/pt/heatmap.svg"/></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/languages.svg"/><img width="100%" alt="Linguagens usadas nos repositórios públicos e privados: TypeScript 66.6%, JavaScript 9.6%, C# 9.0%, Shell 4.9%, PowerShell 2.5%, CSS 2.4%, PLpgSQL 2.4%, Outras 2.6%" src="./cards/light/pt/languages.svg"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/languages.svg"/><img width="100%" alt="Linguagens usadas nos repositórios públicos e privados: TypeScript 66.4%, JavaScript 9.8%, C# 9.0%, Shell 4.9%, PLpgSQL 2.5%, PowerShell 2.4%, CSS 2.4%, Outras 2.6%" src="./cards/light/pt/languages.svg"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/title-building.svg"/><img width="100%" alt="04 O que estou criando" src="./cards/light/pt/title-building.svg"/></picture>
 
@@ -46,4 +46,4 @@
 
 <a href="https://www.linkedin.com/in/eduardo-bergstron-986108143/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/link-linkedin.svg"/><img width="33.33%" alt="LinkedIn: in/eduardo-bergstron" src="./cards/light/pt/link-linkedin.svg"/></picture></a><a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/link-github.svg"/><img width="33.33%" alt="GitHub: github.com/B3RG5TRON" src="./cards/light/pt/link-github.svg"/></picture></a><a href="https://b3rg5tron.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/link-site.svg"/><img width="33.33%" alt="Portfólio: b3rg5tron.github.io" src="./cards/light/pt/link-site.svg"/></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/footer.svg"/><img width="100%" alt="© 2026 Eduardo Bergstron · Porto Alegre, BR. cartões gerados neste repositório · atualizado em 9 dez 2026" src="./cards/light/pt/footer.svg"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/footer.svg"/><img width="100%" alt="© 2026 Eduardo Bergstron · Porto Alegre, BR. cartões gerados neste repositório · atualizado em 10 dez 2026" src="./cards/light/pt/footer.svg"/></picture>
