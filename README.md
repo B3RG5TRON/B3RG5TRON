@@ -14,7 +14,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/stack.svg"/><img width="100%" alt="Stack. Backend: .NET, C#, VB.NET, Node.js, NestJS, Express, Fastify, Prisma; Frontend: React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind, Vite, HTML, CSS; Mobile: React Native, Expo, Swift, Rust, Android, iOS; Data: SQL Server, PostgreSQL, SQLite; DevOps: Docker, Azure, Railway, GitHub Actions, Git, GitHub, Azure DevOps; AI: Claude Code, Spec-Driven Development, OpenRouter, Ollama, Automations, Bots; Design · Tools: Figma, Visual Studio, VS Code" src="./cards/light/en/stack.svg"/></picture>
 
-<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/heatmap.svg"/><img width="100%" alt="GitHub contributions in the last 12 months: 175" src="./cards/light/en/heatmap.svg"/></picture></a>
+<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/heatmap.svg"/><img width="100%" alt="GitHub contributions in the last 12 months: 176" src="./cards/light/en/heatmap.svg"/></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/languages.svg"/><img width="100%" alt="Languages used in public and private repositories: TypeScript 66.4%, JavaScript 9.8%, C# 9.0%, Shell 4.9%, PLpgSQL 2.5%, PowerShell 2.4%, CSS 2.4%, Other 2.6%" src="./cards/light/en/languages.svg"/></picture>
 
@@ -46,4 +46,4 @@
 
 <a href="https://www.linkedin.com/in/eduardo-bergstron-986108143/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/link-linkedin.svg"/><img width="33.33%" alt="LinkedIn: in/eduardo-bergstron" src="./cards/light/en/link-linkedin.svg"/></picture></a><a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/link-github.svg"/><img width="33.33%" alt="GitHub: github.com/B3RG5TRON" src="./cards/light/en/link-github.svg"/></picture></a><a href="https://b3rg5tron.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/link-site.svg"/><img width="33.33%" alt="Portfolio: b3rg5tron.github.io" src="./cards/light/en/link-site.svg"/></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/footer.svg"/><img width="100%" alt="© 2026 Eduardo Bergstron · Porto Alegre, BR. cards generated from this repository · updated 10 Dec 2026" src="./cards/light/en/footer.svg"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/en/footer.svg"/><img width="100%" alt="© 2026 Eduardo Bergstron · Porto Alegre, BR. cards generated from this repository · updated 11 Dec 2026" src="./cards/light/en/footer.svg"/></picture>
