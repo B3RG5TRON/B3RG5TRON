@@ -14,9 +14,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/stack.svg"/><img width="100%" alt="Stack. Backend: .NET, C#, VB.NET, Node.js, NestJS, Express, Fastify, Prisma; Frontend: React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind, Vite, HTML, CSS; Mobile: React Native, Expo, Swift, Rust, Android, iOS; Dados: SQL Server, PostgreSQL, SQLite; DevOps: Docker, Azure, Railway, GitHub Actions, Git, GitHub, Azure DevOps; IA: Claude Code, Spec-Driven Development, OpenRouter, Ollama, Automações, Bots; Design · Ferramentas: Figma, Visual Studio, VS Code" src="./cards/light/pt/stack.svg"/></picture>
 
-<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/heatmap.svg"/><img width="100%" alt="Contribuições no GitHub nos últimos 12 meses: 225" src="./cards/light/pt/heatmap.svg"/></picture></a>
+<a href="https://github.com/B3RG5TRON"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/heatmap.svg"/><img width="100%" alt="Contribuições no GitHub nos últimos 12 meses: 230" src="./cards/light/pt/heatmap.svg"/></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/languages.svg"/><img width="100%" alt="Linguagens usadas nos repositórios públicos e privados: TypeScript 60.9%, Python 12.1%, JavaScript 8.6%, C# 7.4%, Shell 4.0%, PLpgSQL 2.2%, PowerShell 2.0%, Outras 2.7%" src="./cards/light/pt/languages.svg"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/languages.svg"/><img width="100%" alt="Linguagens usadas nos repositórios públicos e privados: TypeScript 61.5%, Python 11.9%, JavaScript 8.5%, C# 7.3%, Shell 3.9%, PLpgSQL 2.3%, PowerShell 2.0%, Outras 2.7%" src="./cards/light/pt/languages.svg"/></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/pt/title-building.svg"/><img width="100%" alt="04 O que estou criando" src="./cards/light/pt/title-building.svg"/></picture>
 
